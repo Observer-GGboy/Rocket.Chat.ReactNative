@@ -9,6 +9,11 @@ prepare_react_native_project!
 def all_pods
   pod 'simdjson', path: '../node_modules/@nozbe/simdjson', modular_headers: true
   pod 'react-native-mmkv', path: '../node_modules/react-native-mmkv', modular_headers: true
+
+  # CallKit 和 LiveKit 集成 - 添加 LiveKit SDK 依赖
+  # 注意：LiveKit 也可以通过 Swift Package Manager 添加，这里使用 CocoaPods
+  pod 'LiveKitClient', '~> 1.0'
+
   $RNFirebaseAnalyticsWithoutAdIdSupport = true
 
   use_expo_modules!

@@ -10,3 +10,7 @@
 #import <MobileCrypto/AESCrypto.h>
 #import <MobileCrypto/RandomUtils.h>
 #import <MobileCrypto/CryptoUtils.h>
+
+// CallKit 和 LiveKit 集成 (2026-02-27)
+// CallKit 是系统框架，无需额外导入
+// LiveKit SDK 通过 CocoaPods 添加
